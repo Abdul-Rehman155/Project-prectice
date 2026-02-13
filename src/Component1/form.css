@@ -1,0 +1,66 @@
+form {
+  width: 400px;
+  margin: 0px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fafafa;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+form div {
+  margin-bottom: 16px;
+}
+
+label {
+  /* display: block; */
+  margin-bottom: 6px;
+  /* font-weight: 500; */
+  color: #333;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 8px;
+  font-size: 14px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+}
+
+input[type="radio"] {
+  width: auto;
+  margin-right: 6px;
+  
+}
+
+button {
+  padding: 5px 10px;
+  margin-right: 5px;
+  background-color: navy;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0052a3;
+}
+
+button[type="button"] {
+  background-color: #888;
+}
+
+button[type="button"]:hover {
+  background-color: #666;
+}
+
+div  {
+  color: red;
+  font-size: 15px;
+  margin-top: 4px;
+}
+.h2{
+color: navy;
+}
